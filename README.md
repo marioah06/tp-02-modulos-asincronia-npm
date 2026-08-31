@@ -20,6 +20,7 @@ Bash
 npm start
 
 ## Estructura del proyecto
+```text
 tp-02-modulos-asincronia-npm/
 ├── datos/
 │   └── juegos.json
