@@ -1,0 +1,38 @@
+[
+  {
+    "titulo": "Catan",
+    "editorial": "Devir",
+    "anio": 1995,
+    "jugadoresMin": 3,
+    "jugadoresMax": 4,
+    "categorias": ["Estrategia", "Comercio"],
+    "disponible": true
+  },
+  {
+    "titulo": "Carcassonne",
+    "editorial": "Devir",
+    "anio": 2000,
+    "jugadoresMin": 2,
+    "jugadoresMax": 5,
+    "categorias": ["Losetas", "Medieval"],
+    "disponible": true
+  },
+  {
+    "titulo": "Ticket to Ride",
+    "editorial": "Days of Wonder",
+    "anio": 2004,
+    "jugadoresMin": 2,
+    "jugadoresMax": 5,
+    "categorias": ["Familiar", "Rutas"],
+    "disponible": false
+  },
+  {
+    "titulo": "Pandemic",
+    "editorial": "Z-Man Games",
+    "anio": 2008,
+    "jugadoresMin": 2,
+    "jugadoresMax": 4,
+    "categorias": ["Cooperativo", "Ciencia"],
+    "disponible": true
+  }
+]
